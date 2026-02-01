@@ -23,7 +23,13 @@ export const links: Route.LinksFunction = () => [
   },
 ];
 
+export default function App() {
+  console.log("4,app");
+  return <Outlet />;
+}
+
 export function Layout({ children }: { children: React.ReactNode }) {
+  console.log("3,root.tsx");
   return (
     <html lang="en">
       <head>
@@ -39,10 +45,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </body>
     </html>
   );
-}
-
-export default function App() {
-  return <Outlet />;
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {

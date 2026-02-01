@@ -9,5 +9,6 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
+  console.log("1,home.tsx");
   return <Welcome />;
 }
